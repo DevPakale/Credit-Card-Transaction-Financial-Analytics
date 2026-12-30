@@ -1,0 +1,25 @@
+use finance;
+CREATE TABLE credit_card_translation (
+    trans_date_trans_time DATETIME,
+    cc_num VARCHAR(50),
+    merchant VARCHAR(50),
+    category VARCHAR(50),
+    amt FLOAT,
+    gender VARCHAR(10),
+    street VARCHAR(50),
+    city VARCHAR(50),
+    state VARCHAR(50),
+    zip BIGINT,
+    lat FLOAT,
+    lon FLOAT,
+    city_pop BIGINT,
+    job VARCHAR(100),
+    dob DATE,
+    trans_num VARCHAR(50),
+    unix_time BIGINT,
+    merch_lat FLOAT,
+    merch_lon FLOAT,
+    is_fraud VARCHAR(5),
+    merch_zipcode VARCHAR(20),
+    customer_full_name VARCHAR(100)
+); 
