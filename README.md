@@ -15,17 +15,17 @@ An end-to-end financial analytics project using Python, MySQL and Power BI to ex
 
 The observations span January 2019 to June 2020. June 2020 is a partial month. Dollar formatting follows the dashboard. The flagged amount does not measure confirmed financial loss.
 
-[Download the detailed 18-page report](report/Credit_Card_Financial_Analytics_Report.pdf)
+[Download the detailed 18-page report](Credit_Card_Financial_Analytics_Report.pdf)
 
 ## Power BI dashboards
 
 ### Amount transaction overview
 
-![Power BI transaction overview showing amount by state, gender and month](Assets/Dashboard/Screenshot%202026-12-30%20204449.png)
+![Power BI transaction overview showing amount by state, gender and month](Amount_Transaction_Overview.png)
 
 ### Fraud rate overview
 
-![Power BI fraud overview showing category rates, gender comparison and monthly activity](Assets/Dashboard/Screenshot%202026-12-30%20204503.png)
+![Power BI fraud overview showing category rates, gender comparison and monthly activity](Fraud_Rate_Overview.png)
 
 The report pages support exploration by transaction category. The screenshots show rounded values. Review the metric definitions below when interpreting the cards and charts.
 
@@ -114,7 +114,7 @@ Credit_Cards_Financial_Analytics/
 │   └── Finance_Analysis.sql
 ├── Power_BI/
 │   └── Credit_Card_Transaction_Analysis.pbix
-├── report/
+├── Reports/
 │   └── Credit_Card_Financial_Analytics_Report.pdf
 └── README.md
 ```
@@ -123,13 +123,13 @@ Credit_Cards_Financial_Analytics/
 
 | File | Purpose |
 | --- | --- |
-| [Data understanding](Jupyter_Notebook/Finance_Data_Understanding.ipynb) | Explore shape, types, nulls and distributions |
-| [Data cleaning](Jupyter_Notebook/Finance_Data_Cleaning.ipynb) | Transform fields and export the cleaned CSV |
-| [Create tables](MySQL/Create_Tables.sql) | Define the transaction table |
-| [Load data](MySQL/Load_Data.sql) | Import the cleaned CSV into MySQL |
-| [Finance analysis](MySQL/Finance_Analysis.sql) | Run transaction and fraud aggregation queries |
-| [Power BI report](Power_BI/Credit_Card_Transaction_Analysis.pbix) | Interactive dashboard file |
-| [Detailed PDF report](report/Credit_Card_Financial_Analytics_Report.pdf) | Methodology, findings and recommendations |
+| [Data understanding](Finance_Data_Understanding.ipynb) | Explore shape, types, nulls and distributions |
+| [Data cleaning](Finance_Data_Cleaning.ipynb) | Transform fields and export the cleaned CSV |
+| [Create tables](Create_Tables.sql) | Define the transaction table |
+| [Load data](Load_Data.sql) | Import the cleaned CSV into MySQL |
+| [Finance analysis](Finance_Analysis.sql) | Run transaction and fraud aggregation queries |
+| [Power BI report](Credit_Card_Transaction_Analysis.pbix) | Interactive dashboard file |
+| [Detailed PDF report](Credit_Card_Financial_Analytics_Report.pdf) | Methodology, findings and recommendations |
 
 ## Run locally
 
